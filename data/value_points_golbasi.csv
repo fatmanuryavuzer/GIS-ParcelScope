@@ -1,0 +1,305 @@
+﻿id,ilan_tarihi,toplama_tarihi,mahalle,imar_durumu,m2,fiyat_tl,unit_tl_m2,emsal,gabari,tapu_durumu,kimden,latitude,longitude,koordinat_kaynagi
+GLB0001,2026-12-04 00:00:00,2026-12-04 00:00:00,Kızılcaşar Mh.,Villa,1500,22000000,14666.67,0.15,,Müstakil Tapulu,Sahibinden,39.819535,32.749282,İlan haritası
+GLB0002,2026-12-04 00:00:00,2026-12-04 00:00:00,Yağlıpınar Mh.,Villa,750,4350000,5800.0,0.2,6.5,Müstakil Tapulu,Emlak Ofisinden,39.660056,32.793047,İlan haritası
+GLB0003,2026-12-04 00:00:00,2026-12-04 00:00:00,Hacılar Mh.,Villa,500,5500000,11000.0,0.5,7.5,Müstakil Tapulu,Emlak Ofisinden,39.782899,32.717269,İlan haritası
+GLB0004,2026-12-04 00:00:00,2026-12-04 00:00:00,Tulumtaş Mh.,Konut,55,325000,5909.09,1,24.5,Hisseli Tapu,Emlak Ofisinden,39.760882,32.68533,İlan haritası
+GLB0005,2026-12-04 00:00:00,2026-12-04 00:00:00,Oyaca Akarsu Mh.,Villa,519,1380000,2658.96,0.5,,Müstakil Tapulu,Emlak Ofisinden,39.61389,32.560661,İlan haritası
+GLB0006,2026-12-03 00:00:00,2026-12-04 00:00:00,Karşıyaka Mh.,Villa,2045,45000000,22004.89,0.2,6.5,Müstakil Tapulu,Emlak Ofisinden,39.814567,32.745314,İlan haritası
+GLB0007,2026-12-03 00:00:00,2026-12-04 00:00:00,Yurtbeyi Mh.,Villa,1500,11500000,7666.67,0.15,,Müstakil Tapulu,Emlak Ofisinden,39.801794,32.874403,İlan haritası
+GLB0008,2026-12-03 00:00:00,2026-12-04 00:00:00,Ahiboz Mh.,Ticari + Konut,9630,28890000,3000.0,0.5,7.5,Müstakil Tapulu,Emlak Ofisinden,39.691089,32.816094,İlan haritası
+GLB0009,2026-12-03 00:00:00,2026-12-04 00:00:00,Tulumtaş Mh.,Toplu Konut,207,1749000,8449.28,1.2,Serbest,Kooperatif Hisseli Tapu,Emlak Ofisinden,39.790098,32.646199,İlan haritası
+GLB0010,2026-12-04 00:00:00,2026-12-04 00:00:00,Karşıyaka Mh.,Villa,902,16750000,18569.84,,,Müstakil Tapulu,Emlak Ofisinden,39.799391,32.750807,İlan haritası
+GLB0011,2026-12-03 00:00:00,2026-12-04 00:00:00,Kızılcaşar Mh.,Villa,1500,13000000,8666.67,0.15,6.5,Kooperatif Hisseli Tapu,Emlak Ofisinden,39.859726,32.742052,İlan haritası
+GLB0012,2026-12-03 00:00:00,2026-12-04 00:00:00,Yurtbeyi Mh.,Ticari,770,8000000,10389.61,,,Hisseli Tapu,Sahibinden,39.829042,32.870283,İlan haritası
+GLB0013,2026-12-03 00:00:00,2026-12-04 00:00:00,Karşıyaka Mh.,Konut,100,2150000,21500.0,,Serbest,Hisseli Tapu,Emlak Ofisinden,39.819841,32.749433,İlan haritası
+GLB0014,2026-12-03 00:00:00,2026-12-04 00:00:00,Karagedik Aydın Mh.,Toplu Konut,100,499000,4990.0,,Serbest,Hisseli Tapu,Emlak Ofisinden,39.64997,32.761162,İlan haritası
+GLB0015,2026-12-03 00:00:00,2026-12-04 00:00:00,Karagedik Aydın Mh.,Konut,2578,4253700,1650.0,1,,Hisseli Tapu,Emlak Ofisinden,39.669878,32.761173,İlan haritası
+GLB0016,2026-12-03 00:00:00,2026-12-04 00:00:00,Karagedik Aydın Mh.,Konut,226,850000,3761.06,1.5,,Hisseli Tapu,Emlak Ofisinden,39.695681,32.785892,İlan haritası
+GLB0017,2026-12-03 00:00:00,2026-12-04 00:00:00,Hacılar Mh.,Villa,220,1525000,6931.82,,,Hisseli Tapu,Emlak Ofisinden,39.806186,32.712355,İlan haritası
+GLB0018,2026-12-03 00:00:00,2026-12-04 00:00:00,Gökçehüyük Mh.,Villa,3057,16500000,5397.45,0.1,,Müstakil Tapulu,Emlak Ofisinden,39.738101,32.719964,İlan haritası
+GLB0019,2026-12-03 00:00:00,2026-12-04 00:00:00,Karaoğlan Mh.,Villa,901,8780000,9744.73,0.2,6.5,Müstakil Tapulu,Emlak Ofisinden,39.759054,32.835951,İlan haritası
+GLB0020,2026-12-03 00:00:00,2026-12-04 00:00:00,Taşpınar Mh.,Konut,1229,89000000,72416.6,0.9,,Tapu Kaydı Yok,Emlak Ofisinden,39.86332,32.775526,İlan haritası
+GLB0021,2026-12-03 00:00:00,2026-12-04 00:00:00,Oyaca Yeşilçam Mh.,Villa,720,875000,1215.28,0.15,,Müstakil Tapulu,Sahibinden,39.603716,32.626579,İlan haritası
+GLB0022,2026-12-03 00:00:00,2026-12-04 00:00:00,Yaylabağ Mh.,Villa,1000,4990000,4990.0,,,Kooperatif Hisseli Tapu,Sahibinden,39.830635,32.885389,İlan haritası
+GLB0023,2026-12-03 00:00:00,2026-12-04 00:00:00,Karşıyaka Mh.,Villa,1500,11495000,7663.33,0.2,6.5,Müstakil Tapulu,Emlak Ofisinden,39.814946,32.74806,İlan haritası
+GLB0024,2026-12-03 00:00:00,2026-12-04 00:00:00,Karagedik Aydın Mh.,Konut,1501,3850000,2564.96,,,Müstakil Tapulu,Emlak Ofisinden,39.643627,32.791374,İlan haritası
+GLB0025,2026-12-03 00:00:00,2026-12-04 00:00:00,İncek Mh.,Villa,927,35500000,38295.58,0.4,6.5,Müstakil Tapulu,Emlak Ofisinden,39.830736,32.706861,İlan haritası
+GLB0027,2026-12-03 00:00:00,2026-12-04 00:00:00,Tulumtaş Mh.,Konut,700,7750000,11071.43,,,Müstakil Tapulu,Emlak Ofisinden,39.80481,32.638197,İlan haritası
+GLB0028,2026-12-02 00:00:00,2026-12-04 00:00:00,Bahçelievler Mh.,Villa,1500,13900000,9266.67,,,Müstakil Tapulu,Emlak Ofisinden,39.814276,32.835951,İlan haritası
+GLB0029,2026-12-02 00:00:00,2026-12-04 00:00:00,İncek Mh.,Villa,944,22656000,24000.0,0.4,6.5,Müstakil Tapulu,Emlak Ofisinden,39.836009,32.698622,İlan haritası
+GLB0030,2026-12-02 00:00:00,2026-12-04 00:00:00,Hacılar Mh.,Konut,3000,19900000,6633.33,0.15,6.5,Müstakil Tapulu,Emlak Ofisinden,39.831501,32.715101,İlan haritası
+GLB0031,2026-12-03 00:00:00,2026-12-04 00:00:00,Hacıhasan Mh.,Villa,455,8100000,17802.2,0.5,6.5,Müstakil Tapulu,Emlak Ofisinden,39.779017,32.750807,İlan haritası
+GLB0032,2026-12-02 00:00:00,2026-12-04 00:00:00,Mahmatlı Mh.,Konut,1000,2100000,2100.0,,,Müstakil Tapulu,Emlak Ofisinden,39.635843,32.937337,İlan haritası
+GLB0033,2026-12-03 00:00:00,2026-12-04 00:00:00,Hacılar Mh.,Villa,1661,18900000,11378.69,0.15,6.5,Müstakil Tapulu,Emlak Ofisinden,39.79458,32.723341,İlan haritası
+GLB0034,2026-12-02 00:00:00,2026-12-04 00:00:00,Gökçehüyük Mh.,Villa,500,3750000,7500.0,0.5,,Müstakil Tapulu,Emlak Ofisinden,39.74471,32.763909,İlan haritası
+GLB0035,2026-12-02 00:00:00,2026-12-04 00:00:00,İncek Mh.,Villa,3000,90000000,30000.0,0.3,,Müstakil Tapulu,Emlak Ofisinden,39.844476,32.722478,İlan haritası
+GLB0036,2026-12-03 00:00:00,2026-12-04 00:00:00,Oyaca Yeşilçam Mh.,Villa,683,5250000,7686.68,,,Müstakil Tapulu,Emlak Ofisinden,39.60058,32.607101,İlan haritası
+GLB0037,2026-12-02 00:00:00,2026-12-04 00:00:00,Taşpınar Mh.,Konut,1612,85000000,52729.53,0.9,6.5,Müstakil Tapulu,Emlak Ofisinden,39.861211,32.76454,İlan haritası
+GLB0038,2026-12-02 00:00:00,2026-12-04 00:00:00,Örencik Mh.,Ticari,3354,110000000,32796.66,0.1,9.5,Müstakil Tapulu,Emlak Ofisinden,39.810056,32.857923,İlan haritası
+GLB0039,2026-12-03 00:00:00,2026-12-04 00:00:00,Taşpınar Mh.,Konut,1842,64250000,34880.56,0.3,6.5,Müstakil Tapulu,Sahibinden,39.865428,32.759046,İlan haritası
+GLB0040,2026-12-02 00:00:00,2026-12-04 00:00:00,Hacılar Mh.,Villa,2095,16000000,7637.23,0.15,,Müstakil Tapulu,Emlak Ofisinden,39.806186,32.704115,İlan haritası
+GLB0041,2026-12-02 00:00:00,2026-12-04 00:00:00,İncek Mh.,Villa,815,29850000,36625.77,0.4,6.5,Müstakil Tapulu,Emlak Ofisinden,39.861313,32.698622,İlan haritası
+GLB0042,2026-12-02 00:00:00,2026-12-04 00:00:00,Hacılar Mh.,Konut,1500,10500000,7000.0,0.15,6.5,Müstakil Tapulu,Emlak Ofisinden,39.803219,32.715112,İlan haritası
+GLB0043,2026-12-03 00:00:00,2026-12-04 00:00:00,Kızılcaşar Mh.,Villa,1060,35750000,33726.42,0.3,6.5,Müstakil Tapulu,Emlak Ofisinden,39.820439,32.723686,İlan haritası
+GLB0044,2026-12-03 00:00:00,2026-12-04 00:00:00,Kızılcaşar Mh.,Villa,345,11600000,33623.19,0.5,,Müstakil Tapulu,Emlak Ofisinden,39.823255,32.714602,İlan haritası
+GLB0045,2026-12-02 00:00:00,2026-12-04 00:00:00,Örencik Mh.,Villa,1500,14500000,9666.67,,,Müstakil Tapulu,Sahibinden,39.820605,32.849684,İlan haritası
+GLB0046,2026-12-03 00:00:00,2026-12-04 00:00:00,Oyaca Akarsu Mh.,Konut,536,2050000,3824.63,,,Müstakil Tapulu,Sahibinden,39.537127,32.595547,İlan haritası
+GLB0047,2026-12-02 00:00:00,2026-12-04 00:00:00,Bağiçi Mh.,Konut,500,2200000,4400.0,0.6,,Müstakil Tapulu,Sahibinden,39.608586,32.931342,İlan haritası
+GLB0048,2026-12-02 00:00:00,2026-12-04 00:00:00,Gökçehüyük Mh.,Ticari,3314,11047000,3333.43,1,,Müstakil Tapulu,Sahibinden,39.742325,32.708978,İlan haritası
+GLB0049,2026-12-02 00:00:00,2026-12-04 00:00:00,Taşpınar Mh.,Konut,28,550000,19642.86,,,Müstakil Tapulu,Sahibinden,39.806637,32.776672,İlan haritası
+GLB0050,2026-12-02 00:00:00,2026-12-04 00:00:00,Kızılcaşar Mh.,Villa,360,15150000,42083.33,0.5,,Müstakil Tapulu,Emlak Ofisinden,39.862429,32.720594,İlan haritası
+GLB0051,2026-12-02 00:00:00,2026-12-04 00:00:00,Tulumtaş Mh.,Villa,520,5800000,11153.85,,,Müstakil Tapulu,Emlak Ofisinden,39.795578,32.671156,İlan haritası
+GLB0052,2026-12-02 00:00:00,2026-12-04 00:00:00,Kızılcaşar Mh.,Konut,1500,14750000,9833.33,0.15,,Müstakil Tapulu,Emlak Ofisinden,39.799764,32.742038,İlan haritası
+GLB0053,2026-12-02 00:00:00,2026-12-04 00:00:00,Karaoğlan Mh.,Villa,750,6800000,9066.67,0.2,6.5,Müstakil Tapulu,Emlak Ofisinden,39.78016,32.829267,İlan haritası
+GLB0054,2026-12-02 00:00:00,2026-12-04 00:00:00,Bahçelievler Mh.,Villa,1500,16250000,10833.33,0.2,6.5,Müstakil Tapulu,Emlak Ofisinden,39.769799,32.813478,İlan haritası
+GLB0055,2026-12-02 00:00:00,2026-12-04 00:00:00,Kızılcaşar Mh.,Villa,1500,15450000,10300.0,0.15,,Müstakil Tapulu,Emlak Ofisinden,39.850669,32.737074,İlan haritası
+GLB0056,2026-12-02 00:00:00,2026-12-04 00:00:00,Ballıkpınar Mh.,Villa,2136,8000000,3745.32,0.15,6.5,Müstakil Tapulu,Emlak Ofisinden,39.741334,32.697405,İlan haritası
+GLB0057,2026-12-01 00:00:00,2026-12-04 00:00:00,Oğulbey Mh.,Sanayi,829,10900000,13148.37,0.5,6.5,Müstakil Tapulu,Emlak Ofisinden,39.737021,32.813978,İlan haritası
+GLB0058,2026-12-01 00:00:00,2026-12-04 00:00:00,Karaoğlan Mh.,Konut,1465,18650000,12730.38,0.5,,Müstakil Tapulu,Sahibinden,39.773593,32.835951,İlan haritası
+GLB0059,2026-12-02 00:00:00,2026-12-04 00:00:00,Kızılcaşar Mh.,Villa,1205,42000000,34854.77,0.3,6.5,Müstakil Tapulu,Emlak Ofisinden,39.828627,32.728834,İlan haritası
+GLB0060,2026-12-01 00:00:00,2026-12-04 00:00:00,Karaoğlan Mh.,Konut,1165,13500000,11587.98,0.5,,Müstakil Tapulu,Sahibinden,39.793829,32.822218,İlan haritası
+GLB0061,2026-12-02 00:00:00,2026-12-04 00:00:00,Karşıyaka Mh.,Villa,700,12000000,17142.86,0.3,,Müstakil Tapulu,Emlak Ofisinden,39.787353,32.776894,İlan haritası
+GLB0062,2026-12-01 00:00:00,2026-12-04 00:00:00,Hacılar Mh.,Villa,1500,12250000,8166.67,0.15,6.5,Müstakil Tapulu,Sahibinden,39.835719,32.726087,İlan haritası
+GLB0063,2026-12-02 00:00:00,2026-12-04 00:00:00,Hacılar Mh.,Villa,1583,6250000,3948.2,0.15,6.5,Müstakil Tapulu,Emlak Ofisinden,39.78397,32.704115,İlan haritası
+GLB0064,2026-12-01 00:00:00,2026-12-04 00:00:00,Karşıyaka Mh.,Villa,1118,13750000,12298.75,0.3,6.5,Müstakil Tapulu,Emlak Ofisinden,39.831689,32.802992,İlan haritası
+GLB0065,2026-12-02 00:00:00,2026-12-04 00:00:00,Hacılar Mh.,Villa,3000,12750000,4250.0,0.15,6.5,Müstakil Tapulu,Emlak Ofisinden,39.777638,32.693128,İlan haritası
+GLB0066,2026-12-02 00:00:00,2026-12-04 00:00:00,Oyaca Yeşilçam Mh.,Ticari,1870,9500000,5080.21,0.75,,Müstakil Tapulu,Emlak Ofisinden,39.598437,32.6101,İlan haritası
+GLB0067,2026-12-01 00:00:00,2026-12-04 00:00:00,Tulumtaş Mh.,Villa,500,5750000,11500.0,0.3,6.5,Müstakil Tapulu,Emlak Ofisinden,39.791357,32.690382,İlan haritası
+GLB0068,2026-12-02 00:00:00,2026-12-04 00:00:00,Hacılar Mh.,Villa,958,9900000,10334.03,0.2,,Müstakil Tapulu,Sahibinden,39.781569,32.72692,İlan haritası
+GLB0069,2026-12-01 00:00:00,2026-12-04 00:00:00,Karşıyaka Mh.,Villa,799,8950000,11201.5,0.2,6.5,Müstakil Tapulu,Emlak Ofisinden,39.807706,32.734327,İlan haritası
+GLB0070,2026-12-02 00:00:00,2026-12-04 00:00:00,Kızılcaşar Mh.,Villa,1800,19500000,10833.33,0.15,6.5,Müstakil Tapulu,Emlak Ofisinden,39.812707,32.734232,İlan haritası
+GLB0071,2026-12-01 00:00:00,2026-12-04 00:00:00,Hacılar Mh.,Villa,1500,10790000,7193.33,0.15,6.5,Müstakil Tapulu,Emlak Ofisinden,39.808901,32.701379,İlan haritası
+GLB0072,2026-12-01 00:00:00,2026-12-04 00:00:00,Bahçelievler Mh.,Villa,3000,17500000,5833.33,0.15,6.5,Müstakil Tapulu,Emlak Ofisinden,39.80012,32.802992,İlan haritası
+GLB0073,2026-12-02 00:00:00,2026-12-04 00:00:00,Oğulbey Mh.,Sanayi,11388,57000000,5005.27,,,Müstakil Tapulu,Emlak Ofisinden,39.63997,32.832605,İlan haritası
+GLB0074,2026-12-01 00:00:00,2026-12-04 00:00:00,Hacılar Mh.,Villa,1148,26000000,22648.08,0.3,6.5,Müstakil Tapulu,Emlak Ofisinden,39.797457,32.699269,İlan haritası
+GLB0075,2026-12-02 00:00:00,2026-12-04 00:00:00,İncek Mh.,Ticari + Konut,1313,98500000,75019.04,0.4,,Müstakil Tapulu,Emlak Ofisinden,39.817421,32.706234,İlan haritası
+GLB0076,2026-12-01 00:00:00,2026-12-04 00:00:00,Hacılar Mh.,Villa,1500,15500000,10333.33,0.15,,Müstakil Tapulu,Sahibinden,39.827965,32.728834,İlan haritası
+GLB0077,2026-12-01 00:00:00,2026-12-04 00:00:00,Tulumtaş Mh.,Villa,852,7950000,9330.99,0.3,6.5,Müstakil Tapulu,Emlak Ofisinden,39.794244,32.671156,İlan haritası
+GLB0078,2026-12-02 00:00:00,2026-12-04 00:00:00,Mahmatlı Mh.,Konut,400,1435000,3587.5,,,Müstakil Tapulu,Emlak Ofisinden,39.558798,32.902109,İlan haritası
+GLB0079,2026-12-01 00:00:00,2026-12-04 00:00:00,Tulumtaş Mh.,Villa,510,3700000,7254.9,0.3,6.5,Müstakil Tapulu,Emlak Ofisinden,39.793436,32.649183,İlan haritası
+GLB0080,2026-12-02 00:00:00,2026-12-04 00:00:00,Karaoğlan Mh.,Villa,1551,12450000,8027.08,0.15,,Müstakil Tapulu,Emlak Ofisinden,39.741343,32.818382,İlan haritası
+GLB0081,2026-12-01 00:00:00,2026-12-04 00:00:00,Karagedik Aydın Mh.,Villa,1000,1420000,1420.0,0.2,,Müstakil Tapulu,Emlak Ofisinden,39.614001,32.788025,İlan haritası
+GLB0082,2026-12-01 00:00:00,2026-12-04 00:00:00,İncek Mh.,Konut,2170,63000000,29032.26,0.4,6.5,Müstakil Tapulu,Emlak Ofisinden,39.802787,32.703986,İlan haritası
+GLB0083,2026-12-01 00:00:00,2026-12-04 00:00:00,Gökçehüyük Mh.,Konut,732,3500000,4781.42,0.2,6.5,Müstakil Tapulu,Emlak Ofisinden,39.74471,32.741937,İlan haritası
+GLB0084,2026-12-01 00:00:00,2026-12-04 00:00:00,Ballıkpınar Mh.,Villa,1759,6100000,3467.88,0.15,6.5,Müstakil Tapulu,Emlak Ofisinden,39.752947,32.693218,İlan haritası
+GLB0086,2026-11-30 00:00:00,2026-12-04 00:00:00,Bezirhane Mh.,Konut,669,2300000,3437.97,0.6,6.5,Müstakil Tapulu,Emlak Ofisinden,39.532752,32.877699,İlan haritası
+GLB0087,2026-12-01 00:00:00,2026-12-04 00:00:00,Tulumtaş Mh.,Villa,552,6200000,11231.88,0.3,6.5,Müstakil Tapulu,Emlak Ofisinden,39.768041,32.650553,İlan haritası
+GLB0088,2026-11-30 00:00:00,2026-12-04 00:00:00,Kızılcaşar Mh.,Konut,1500,15750000,10500.0,0.15,6.5,Müstakil Tapulu,Emlak Ofisinden,39.859204,32.720594,İlan haritası
+GLB0089,2026-11-30 00:00:00,2026-12-04 00:00:00,Ahiboz Mh.,Sanayi,52350,120000000,2292.26,,,Müstakil Tapulu,Sahibinden,39.705845,32.8518,İlan haritası
+GLB0090,2026-11-30 00:00:00,2026-12-04 00:00:00,Hacılar Mh.,Ticari,1133,26000000,22947.93,0.3,10.5,Müstakil Tapulu,Sahibinden,39.833798,32.731581,İlan haritası
+GLB0091,2026-12-01 00:00:00,2026-12-04 00:00:00,Kızılcaşar Mh.,Villa,1000,24900000,24900.0,0.3,,Müstakil Tapulu,Emlak Ofisinden,39.819509,32.749699,İlan haritası
+GLB0092,2026-11-30 00:00:00,2026-12-04 00:00:00,Ahiboz Mh.,Sanayi,31775,100000000,3147.13,0.5,17.5,Müstakil Tapulu,Emlak Ofisinden,39.665839,32.873772,İlan haritası
+GLB0093,2026-12-01 00:00:00,2026-12-04 00:00:00,Hacılar Mh.,Villa,1500,9000000,6000.0,0.15,6.5,Müstakil Tapulu,Emlak Ofisinden,39.777936,32.716445,İlan haritası
+GLB0094,2026-11-30 00:00:00,2026-12-04 00:00:00,Tulumtaş Mh.,Villa,854,12750000,14929.74,0.3,6.5,Müstakil Tapulu,Emlak Ofisinden,39.800839,32.657423,İlan haritası
+GLB0095,2026-11-30 00:00:00,2026-12-04 00:00:00,Hacılar Mh.,Villa,3150,31000000,9841.27,,,Müstakil Tapulu,Emlak Ofisinden,39.805145,32.728834,İlan haritası
+GLB0096,2026-12-01 00:00:00,2026-12-04 00:00:00,Oğulbey Mh.,Sanayi,12085,290040000,24000.0,,,Müstakil Tapulu,Sahibinden,39.643803,32.825234,İlan haritası
+GLB0097,2026-12-01 00:00:00,2026-12-04 00:00:00,Tulumtaş Mh.,Villa,1013,14500000,14313.92,0.3,,Müstakil Tapulu,Emlak Ofisinden,39.762942,32.66709,İlan haritası
+GLB0098,2026-11-30 00:00:00,2026-12-04 00:00:00,Tulumtaş Mh.,Villa,603,7000000,11608.62,0.3,,Müstakil Tapulu,Emlak Ofisinden,39.789246,32.671156,İlan haritası
+GLB0099,2026-12-01 00:00:00,2026-12-04 00:00:00,Kızılcaşar Mh.,Villa,345,14000000,40579.71,0.5,6.5,Müstakil Tapulu,Emlak Ofisinden,39.830314,32.718645,İlan haritası
+GLB0100,2026-11-30 00:00:00,2026-12-04 00:00:00,Çayırlı Mh.,Villa,773,1890000,2445.02,0.5,3.5,Müstakil Tapulu,Emlak Ofisinden,39.722317,32.582635,İlan haritası
+GLB0101,2026-11-30 00:00:00,2026-12-04 00:00:00,Karaoğlan Mh.,Villa,1858,16000000,8611.41,0.15,6.5,Müstakil Tapulu,Emlak Ofisinden,39.792828,32.830458,İlan haritası
+GLB0102,2026-12-01 00:00:00,2026-12-04 00:00:00,Karşıyaka Mh.,Villa,876,14500000,16552.51,0.2,6.5,Müstakil Tapulu,Sahibinden,39.776221,32.767531,İlan haritası
+GLB0104,2026-11-30 00:00:00,2026-12-04 00:00:00,İncek Mh.,Villa,1060,22500000,21226.42,0.4,6.5,Müstakil Tapulu,Emlak Ofisinden,39.829681,32.665663,İlan haritası
+GLB0105,2026-12-01 00:00:00,2026-12-04 00:00:00,Kızılcaşar Mh.,Villa,959,39000000,40667.36,0.5,6.5,Müstakil Tapulu,Emlak Ofisinden,39.832133,32.727698,İlan haritası
+GLB0106,2026-11-30 00:00:00,2026-12-04 00:00:00,Yurtbeyi Mh.,Villa,1221,4300000,3521.7,,,Müstakil Tapulu,Emlak Ofisinden,39.796842,32.889692,İlan haritası
+GLB0109,2026-11-30 00:00:00,2026-12-04 00:00:00,Bezirhane Mh.,Villa,1520,4600000,3026.32,0.6,6.5,Müstakil Tapulu,Emlak Ofisinden,39.558267,32.888685,İlan haritası
+GLB0110,2026-12-01 00:00:00,2026-12-04 00:00:00,Karagedik Aydın Mh.,Konut,760,3750000,4934.21,0.9,,Müstakil Tapulu,Emlak Ofisinden,39.578018,32.789703,İlan haritası
+GLB0112,2026-11-30 00:00:00,2026-12-04 00:00:00,Ballıkpınar Mh.,Konut,2040,37900000,18578.43,,,Müstakil Tapulu,Emlak Ofisinden,39.779125,32.7563,İlan haritası
+GLB0113,2026-12-01 00:00:00,2026-12-04 00:00:00,Hacılar Mh.,Villa,3000,16000000,5333.33,0.15,6.5,Müstakil Tapulu,Emlak Ofisinden,39.778119,32.713518,İlan haritası
+GLB0114,2026-11-30 00:00:00,2026-12-04 00:00:00,Oyaca Akarsu Mh.,Villa,4402,15000000,3407.54,0.5,,Müstakil Tapulu,Emlak Ofisinden,39.548239,32.640402,İlan haritası
+GLB0115,2026-12-01 00:00:00,2026-12-04 00:00:00,Çimşit Mh.,Villa,1065,2950000,2769.95,0.2,,Müstakil Tapulu,Emlak Ofisinden,39.430916,32.874939,İlan haritası
+GLB0116,2026-12-01 00:00:00,2026-12-04 00:00:00,Ballıkpınar Mh.,Villa,1556,17500000,11246.79,,,Müstakil Tapulu,Emlak Ofisinden,39.738414,32.749516,İlan haritası
+GLB0117,2026-12-01 00:00:00,2026-12-04 00:00:00,Hacılar Mh.,Villa,750,6500000,8666.67,0.2,6.5,Müstakil Tapulu,Emlak Ofisinden,39.76746,32.715268,İlan haritası
+GLB0118,2026-11-29 00:00:00,2026-12-04 00:00:00,Velihimmetli Mh.,Konut,250,1850000,7400.0,,,Müstakil Tapulu,Sahibinden,39.693498,32.65273,İlan haritası
+GLB0119,2026-11-29 00:00:00,2026-12-04 00:00:00,Yağlıpınar Mh.,Villa,753,6900000,9163.35,0.5,6.5,Müstakil Tapulu,Emlak Ofisinden,39.657403,32.813842,İlan haritası
+GLB0120,2026-12-01 00:00:00,2026-12-04 00:00:00,Hacılar Mh.,Villa,1500,10750000,7166.67,0.15,6.5,Müstakil Tapulu,Emlak Ofisinden,39.779113,32.742561,İlan haritası
+GLB0121,2026-11-28 00:00:00,2026-12-04 00:00:00,Hacılar Mh.,Villa,4017,18500000,4605.43,0.15,6.5,Müstakil Tapulu,Emlak Ofisinden,39.753113,32.72513,İlan haritası
+GLB0122,2026-11-30 00:00:00,2026-12-04 00:00:00,Karşıyaka Mh.,Konut,3713,32000000,8618.37,0.25,,Müstakil Tapulu,Emlak Ofisinden,39.786069,32.766011,İlan haritası
+GLB0123,2026-11-28 00:00:00,2026-12-04 00:00:00,Karaali Merkez Mh.,Villa,2828,2200000,777.93,0.3,6.5,Müstakil Tapulu,Emlak Ofisinden,39.667689,32.949992,İlan haritası
+GLB0124,2026-11-30 00:00:00,2026-12-04 00:00:00,Halaçlı Mh.,Villa,616,5300000,8603.9,0.5,,Müstakil Tapulu,Emlak Ofisinden,39.71137,32.609213,İlan haritası
+GLB0125,2026-11-28 00:00:00,2026-12-04 00:00:00,Karşıyaka Mh.,Villa,1000,15000000,15000.0,,,Müstakil Tapulu,Emlak Ofisinden,39.784458,32.779527,İlan haritası
+GLB0126,2026-11-28 00:00:00,2026-12-04 00:00:00,Bahçelievler Mh.,Villa,1000,9200000,9200.0,0.2,6.5,Müstakil Tapulu,Emlak Ofisinden,39.774582,32.830128,İlan haritası
+GLB0127,2026-11-30 00:00:00,2026-12-04 00:00:00,Oğulbey Mh.,Sanayi,750,14000000,18666.67,0.5,6.5,Müstakil Tapulu,Emlak Ofisinden,39.701869,32.826341,İlan haritası
+GLB0128,2026-11-28 00:00:00,2026-12-04 00:00:00,Hacılar Mh.,Villa,825,8000000,9696.97,0.2,6.5,Müstakil Tapulu,Emlak Ofisinden,39.772526,32.717246,İlan haritası
+GLB0129,2026-11-30 00:00:00,2026-12-04 00:00:00,Karşıyaka Mh.,Villa,1500,14850000,9900.0,0.15,6.5,Müstakil Tapulu,Emlak Ofisinden,39.798585,32.753441,İlan haritası
+GLB0130,2026-11-28 00:00:00,2026-12-04 00:00:00,Kızılcaşar Mh.,Konut,351,12250000,34900.28,0.5,,Müstakil Tapulu,Emlak Ofisinden,39.829582,32.729481,İlan haritası
+GLB0131,2026-11-28 00:00:00,2026-12-04 00:00:00,Taşpınar Mh.,Konut,421,17650000,41923.99,0.9,,Müstakil Tapulu,Emlak Ofisinden,39.832168,32.755014,İlan haritası
+GLB0132,2026-11-30 00:00:00,2026-12-04 00:00:00,Karaali Yazlık Mh.,Konut,841,2750000,3269.92,,,Müstakil Tapulu,Sahibinden,39.649786,32.929746,İlan haritası
+GLB0133,2026-11-28 00:00:00,2026-12-04 00:00:00,Kızılcaşar Mh.,Villa,3586,45000000,12548.8,0.15,6.5,Müstakil Tapulu,Emlak Ofisinden,39.800966,32.733411,İlan haritası
+GLB0134,2026-11-30 00:00:00,2026-12-04 00:00:00,Mahmatlı Mh.,Villa,3128,6500000,2078.01,,,Müstakil Tapulu,Emlak Ofisinden,39.574475,32.884052,İlan haritası
+GLB0135,2026-11-30 00:00:00,2026-12-04 00:00:00,Hacılar Mh.,Villa,3010,17900000,5946.84,0.15,,Müstakil Tapulu,Emlak Ofisinden,39.74406,32.735651,İlan haritası
+GLB0136,2026-11-28 00:00:00,2026-12-04 00:00:00,Karşıyaka Mh.,Villa,1500,44800000,29866.67,,,Müstakil Tapulu,Sahibinden,39.784348,32.763051,İlan haritası
+GLB0137,2026-11-28 00:00:00,2026-12-04 00:00:00,Karşıyaka Mh.,Konut,196,929000,4739.8,,,Müstakil Tapulu,Emlak Ofisinden,39.739239,32.774913,İlan haritası
+GLB0138,2026-11-30 00:00:00,2026-12-04 00:00:00,Ballıkpınar Mh.,Konut,1500,16000000,10666.67,0.15,,Müstakil Tapulu,Sahibinden,39.742508,32.726087,İlan haritası
+GLB0139,2026-11-28 00:00:00,2026-12-04 00:00:00,Hacılar Mh.,Villa,1537,20000000,13012.36,0.15,,Müstakil Tapulu,Emlak Ofisinden,39.75891,32.73359,İlan haritası
+GLB0140,2026-11-28 00:00:00,2026-12-04 00:00:00,Yurtbeyi Mh.,Konut,1500,10750000,7166.67,0.15,,Müstakil Tapulu,Emlak Ofisinden,39.775781,32.857618,İlan haritası
+GLB0141,2026-11-30 00:00:00,2026-12-04 00:00:00,Kızılcaşar Mh.,Villa,395,14500000,36708.86,0.5,,Müstakil Tapulu,Emlak Ofisinden,39.831488,32.714884,İlan haritası
+GLB0142,2026-11-28 00:00:00,2026-12-04 00:00:00,Bahçelievler Mh.,Villa,1709,19900000,11644.24,0.2,6.5,Müstakil Tapulu,Emlak Ofisinden,39.776435,32.820477,İlan haritası
+GLB0143,2026-11-30 00:00:00,2026-12-04 00:00:00,Tulumtaş Mh.,Villa,530,6500000,12264.15,0.3,,Müstakil Tapulu,Emlak Ofisinden,39.755619,32.667554,İlan haritası
+GLB0144,2026-11-28 00:00:00,2026-12-04 00:00:00,Hacılar Mh.,Villa,800,6740000,8425.0,0.2,,Müstakil Tapulu,Emlak Ofisinden,39.772735,32.716743,İlan haritası
+GLB0145,2026-11-30 00:00:00,2026-12-04 00:00:00,Bahçelievler Mh.,Villa,1500,9250000,6166.67,0.15,,Müstakil Tapulu,Emlak Ofisinden,39.753861,32.830573,İlan haritası
+GLB0146,2026-11-30 00:00:00,2026-12-04 00:00:00,Bahçelievler Mh.,Villa,1500,9500000,6333.33,0.15,,Müstakil Tapulu,Emlak Ofisinden,39.751115,32.829902,İlan haritası
+GLB0147,2026-11-28 00:00:00,2026-12-04 00:00:00,Karagedik Aydın Mh.,Villa,1000,2300000,2300.0,0.3,6.5,Müstakil Tapulu,Emlak Ofisinden,39.583059,32.777755,İlan haritası
+GLB0148,2026-11-28 00:00:00,2026-12-04 00:00:00,Hacılar Mh.,Villa,1500,12000000,8000.0,0.2,Serbest,Müstakil Tapulu,Emlak Ofisinden,39.755165,32.730028,İlan haritası
+GLB0149,2026-11-30 00:00:00,2026-12-04 00:00:00,Boyalık Mh.,Konut,1354,1640000,1211.23,0.6,6.5,Müstakil Tapulu,Emlak Ofisinden,39.48206,32.667314,İlan haritası
+GLB0150,2026-11-28 00:00:00,2026-12-04 00:00:00,Koparan Mh.,Konut,11628,120000000,10319.92,0.5,12.5,Müstakil Tapulu,Emlak Ofisinden,39.738876,32.684011,İlan haritası
+GLB0153,2026-11-30 00:00:00,2026-12-04 00:00:00,Ahiboz Mh.,Toplu Konut,3136,4500000,1434.95,0.7,,Müstakil Tapulu,Emlak Ofisinden,39.586591,32.865274,İlan haritası
+GLB0154,2026-11-30 00:00:00,2026-12-04 00:00:00,Bezirhane Mh.,Konut,684,1700000,2485.38,0.6,6.5,Müstakil Tapulu,Emlak Ofisinden,39.48414,32.868454,İlan haritası
+GLB0155,2026-11-27 00:00:00,2026-12-04 00:00:00,Karşıyaka Mh.,Konut,792,9750000,12310.61,0.2,6.5,Müstakil Tapulu,Emlak Ofisinden,39.764806,32.756556,İlan haritası
+GLB0156,2026-11-27 00:00:00,2026-12-04 00:00:00,Oyaca Akarsu Mh.,Villa,1600,2690000,1681.25,,,Müstakil Tapulu,Emlak Ofisinden,39.546984,32.633552,İlan haritası
+GLB0157,2026-11-30 00:00:00,2026-12-04 00:00:00,Ballıkpınar Mh.,Villa,1000,11700000,11700.0,0.2,6.5,Müstakil Tapulu,Emlak Ofisinden,39.735766,32.729088,İlan haritası
+GLB0158,2026-11-27 00:00:00,2026-12-04 00:00:00,Karaoğlan Mh.,Ticari,5700,36400000,6385.96,0.8,,Müstakil Tapulu,Emlak Ofisinden,39.737174,32.801983,İlan haritası
+GLB0159,2026-11-30 00:00:00,2026-12-04 00:00:00,Tulumtaş Mh.,Villa,1295,8950000,6911.2,0.3,6.5,Müstakil Tapulu,Emlak Ofisinden,39.75073,32.673794,İlan haritası
+GLB0160,2026-11-29 00:00:00,2026-12-04 00:00:00,Karşıyaka Mh.,Villa,959,14000000,14598.54,0.2,6.5,Müstakil Tapulu,Emlak Ofisinden,39.782081,32.750512,İlan haritası
+GLB0161,2026-11-27 00:00:00,2026-12-04 00:00:00,Bezirhane Mh.,Konut,310,500000,1612.9,0.5,,Müstakil Tapulu,Sahibinden,39.452233,32.834801,İlan haritası
+GLB0162,2026-11-29 00:00:00,2026-12-04 00:00:00,Kızılcaşar Mh.,Villa,345,12750000,36956.52,0.5,,Müstakil Tapulu,Emlak Ofisinden,39.833867,32.722379,İlan haritası
+GLB0164,2026-11-29 00:00:00,2026-12-04 00:00:00,Karşıyaka Mh.,Villa,4000,63500000,15875.0,0.2,6.5,Müstakil Tapulu,Emlak Ofisinden,39.786646,32.747284,İlan haritası
+GLB0165,2026-11-27 00:00:00,2026-12-04 00:00:00,Kızılcaşar Mh.,Villa,345,10799000,31301.45,,,Müstakil Tapulu,Emlak Ofisinden,39.83113,32.714308,İlan haritası
+GLB0166,2026-11-29 00:00:00,2026-12-04 00:00:00,Karagedik Aydın Mh.,Villa,1000,2275000,2275.0,0.3,,Müstakil Tapulu,Sahibinden,39.587368,32.786558,İlan haritası
+GLB0167,2026-11-29 00:00:00,2026-12-04 00:00:00,Çimşit Mh.,Konut,1074,1794000,1670.39,,,Müstakil Tapulu,Emlak Ofisinden,39.430735,32.885083,İlan haritası
+GLB0168,2026-11-27 00:00:00,2026-12-04 00:00:00,Karşıyaka Mh.,Villa,1500,16550000,11033.33,0.2,,Müstakil Tapulu,Emlak Ofisinden,39.773557,32.74787,İlan haritası
+GLB0169,2026-11-29 00:00:00,2026-12-04 00:00:00,İncek Mh.,Villa,1022,24528000,24000.0,0.4,6.5,Müstakil Tapulu,Emlak Ofisinden,39.78887,32.695604,İlan haritası
+GLB0170,2026-11-27 00:00:00,2026-12-04 00:00:00,Velihimmetli Mh.,Villa,871,2900000,3329.51,0.5,6.5,Müstakil Tapulu,Emlak Ofisinden,39.695183,32.656313,İlan haritası
+GLB0171,2026-11-29 00:00:00,2026-12-04 00:00:00,İncek Mh.,Villa,1033,24792000,24000.0,0.4,6.5,Müstakil Tapulu,Emlak Ofisinden,39.790221,32.696882,İlan haritası
+GLB0172,2026-11-27 00:00:00,2026-12-04 00:00:00,Bahçelievler Mh.,Villa,1500,10200000,6800.0,0.15,6.5,Müstakil Tapulu,Emlak Ofisinden,39.754039,32.821222,İlan haritası
+GLB0173,2026-11-29 00:00:00,2026-12-04 00:00:00,Bezirhane Mh.,Villa,328,600000,1829.27,0.5,6.5,Müstakil Tapulu,Emlak Ofisinden,39.447732,32.839247,İlan haritası
+GLB0174,2026-11-27 00:00:00,2026-12-04 00:00:00,Hacılar Mh.,Villa,1500,21000000,14000.0,0.15,6.5,Müstakil Tapulu,Emlak Ofisinden,39.774441,32.713773,İlan haritası
+GLB0175,2026-11-29 00:00:00,2026-12-04 00:00:00,Karşıyaka Mh.,Villa,949,18500000,19494.2,0.3,6.5,Müstakil Tapulu,Emlak Ofisinden,39.781873,32.781038,İlan haritası
+GLB0176,2026-11-27 00:00:00,2026-12-04 00:00:00,Oğulbey Mh.,Konut,970,7850000,8092.78,0.2,,Müstakil Tapulu,Emlak Ofisinden,39.68861,32.821909,İlan haritası
+GLB0177,2026-11-29 00:00:00,2026-12-04 00:00:00,Karaoğlan Mh.,Villa,829,6750000,8142.34,0.2,6.5,Müstakil Tapulu,Sahibinden,39.736666,32.833531,İlan haritası
+GLB0178,2026-11-27 00:00:00,2026-12-04 00:00:00,Hacılar Mh.,Villa,3120,35000000,11217.95,,,Müstakil Tapulu,Sahibinden,39.785364,32.727014,İlan haritası
+GLB0179,2026-11-29 00:00:00,2026-12-04 00:00:00,Hacılar Mh.,Konut,6000,69000000,11500.0,0.15,6.5,Müstakil Tapulu,Sahibinden,39.7564,32.733174,İlan haritası
+GLB0180,2026-11-27 00:00:00,2026-12-04 00:00:00,Tulumtaş Mh.,Konut,3097,168000000,54246.04,0.3,,Müstakil Tapulu,Sahibinden,39.768073,32.674675,İlan haritası
+GLB0181,2026-11-27 00:00:00,2026-12-04 00:00:00,Tulumtaş Mh.,Villa,720,7500000,10416.67,0.3,,Müstakil Tapulu,Emlak Ofisinden,39.76121,32.670137,İlan haritası
+GLB0182,2026-11-29 00:00:00,2026-12-04 00:00:00,Hacılar Mh.,Villa,1208,3250000,2690.4,,,Müstakil Tapulu,Emlak Ofisinden,39.755712,32.749914,İlan haritası
+GLB0183,2026-11-27 00:00:00,2026-12-04 00:00:00,İncek Mh.,Villa,4736,200000000,42229.73,0.3,6.5,Müstakil Tapulu,Emlak Ofisinden,39.807625,32.707169,İlan haritası
+GLB0184,2026-11-29 00:00:00,2026-12-04 00:00:00,Karşıyaka Mh.,Villa,7234,161000000,22256.01,0.4,,Müstakil Tapulu,Emlak Ofisinden,39.790709,32.781747,İlan haritası
+GLB0185,2026-11-26 00:00:00,2026-12-04 00:00:00,İncek Mh.,Konut,1000,35000000,35000.0,0.4,6.5,Müstakil Tapulu,Emlak Ofisinden,39.784782,32.679812,İlan haritası
+GLB0186,2026-11-26 00:00:00,2026-12-04 00:00:00,Karaoğlan Mh.,Konut,2656,19100000,7191.27,0.15,6.5,Müstakil Tapulu,Sahibinden,39.740411,32.817328,İlan haritası
+GLB0187,2026-11-29 00:00:00,2026-12-04 00:00:00,Bahçelievler Mh.,Villa,1598,11250000,7040.05,0.15,6.5,Müstakil Tapulu,Emlak Ofisinden,39.753548,32.823162,İlan haritası
+GLB0188,2026-11-26 00:00:00,2026-12-04 00:00:00,Tulumtaş Mh.,Villa,928,12500000,13469.83,0.3,6.5,Müstakil Tapulu,Emlak Ofisinden,39.765199,32.642478,İlan haritası
+GLB0189,2026-11-29 00:00:00,2026-12-04 00:00:00,Kızılcaşar Mh.,Villa,1500,20950000,13966.67,0.15,6.5,Müstakil Tapulu,Emlak Ofisinden,39.813017,32.745097,İlan haritası
+GLB0190,2026-11-26 00:00:00,2026-12-04 00:00:00,Tulumtaş Mh.,Villa,1040,10000000,9615.38,0.3,6.5,Müstakil Tapulu,Sahibinden,39.760329,32.660349,İlan haritası
+GLB0191,2026-11-26 00:00:00,2026-12-04 00:00:00,Karaoğlan Mh.,Villa,1500,9750000,6500.0,0.15,,Müstakil Tapulu,Emlak Ofisinden,39.73635,32.83204,İlan haritası
+GLB0192,2026-11-26 00:00:00,2026-12-04 00:00:00,Gökçehüyük Mh.,Villa,512,7000000,13671.88,,,Müstakil Tapulu,Sahibinden,39.662651,32.736656,İlan haritası
+GLB0193,2026-11-26 00:00:00,2026-12-04 00:00:00,Halaçlı Mh.,Konut,6100,31500000,5163.93,1,15.5,Müstakil Tapulu,Emlak Ofisinden,39.683653,32.598149,İlan haritası
+GLB0194,2026-11-26 00:00:00,2026-12-04 00:00:00,Hacıhasan Mh.,Villa,900,13400000,14888.89,,,Müstakil Tapulu,Emlak Ofisinden,39.753373,32.75881,İlan haritası
+GLB0195,2026-11-28 00:00:00,2026-12-04 00:00:00,Bahçelievler Mh.,Villa,1645,18900000,11489.36,,6.5,Müstakil Tapulu,Emlak Ofisinden,39.774204,32.829859,İlan haritası
+GLB0196,2026-11-26 00:00:00,2026-12-04 00:00:00,Hacılar Mh.,Villa,1716,11000000,6410.26,0.15,6.5,Müstakil Tapulu,Emlak Ofisinden,39.775295,32.743105,İlan haritası
+GLB0197,2026-11-28 00:00:00,2026-12-04 00:00:00,Oyaca Yeşilçam Mh.,Villa,744,900000,1209.68,0.15,,Müstakil Tapulu,Emlak Ofisinden,39.54395,32.646008,İlan haritası
+GLB0198,2026-11-26 00:00:00,2026-12-04 00:00:00,Taşpınar Mh.,Konut,630,65000000,103174.6,0.9,10.5,Müstakil Tapulu,Emlak Ofisinden,39.834273,32.764429,İlan haritası
+GLB0199,2026-11-28 00:00:00,2026-12-04 00:00:00,Karaali Yazlık Mh.,Villa,2300,3500000,1521.74,0.05,,Müstakil Tapulu,Emlak Ofisinden,39.58795,32.96236,İlan haritası
+GLB0200,2026-11-28 00:00:00,2026-12-04 00:00:00,Karaali Yazlık Mh.,Villa,1259,2350000,1866.56,0.3,6.5,Müstakil Tapulu,Emlak Ofisinden,39.639702,32.929525,İlan haritası
+GLB0201,2026-11-26 00:00:00,2026-12-04 00:00:00,Hacıhasan Mh.,Villa,1028,15750000,15321.01,,,Müstakil Tapulu,Emlak Ofisinden,39.746288,32.747747,İlan haritası
+GLB0202,2026-11-26 00:00:00,2026-12-04 00:00:00,Karşıyaka Mh.,Ticari,1829,40500000,22143.25,0.2,6.5,Müstakil Tapulu,Emlak Ofisinden,39.762293,32.750548,İlan haritası
+GLB0203,2026-11-28 00:00:00,2026-12-04 00:00:00,Karşıyaka Mh.,Villa,1000,15250000,15250.0,0.2,6.5,Müstakil Tapulu,Emlak Ofisinden,39.767989,32.763497,İlan haritası
+GLB0204,2026-11-28 00:00:00,2026-12-04 00:00:00,Karşıyaka Mh.,Villa,830,12500000,15060.24,0.2,6.5,Müstakil Tapulu,Emlak Ofisinden,39.767956,32.763377,İlan haritası
+GLB0205,2026-11-26 00:00:00,2026-12-04 00:00:00,Yağlıpınar Mh.,Sanayi,69026,450000000,6519.28,,,Müstakil Tapulu,Emlak Ofisinden,39.655757,32.819792,İlan haritası
+GLB0206,2026-11-26 00:00:00,2026-12-04 00:00:00,Tulumtaş Mh.,Villa,593,6400000,10792.58,0.3,,Müstakil Tapulu,Emlak Ofisinden,39.761109,32.669963,İlan haritası
+GLB0207,2026-11-28 00:00:00,2026-12-04 00:00:00,Kızılcaşar Mh.,Villa,2180,44900000,20596.33,,,Müstakil Tapulu,Emlak Ofisinden,39.816576,32.743449,İlan haritası
+GLB0208,2026-11-26 00:00:00,2026-12-04 00:00:00,Bahçelievler Mh.,Villa,3004,20250000,6741.01,0.15,6.5,Müstakil Tapulu,Emlak Ofisinden,39.751622,32.810532,İlan haritası
+GLB0209,2026-11-28 00:00:00,2026-12-04 00:00:00,Hacılar Mh.,Villa,1643,18500000,11259.89,0.15,6.5,Müstakil Tapulu,Emlak Ofisinden,39.759694,32.731691,İlan haritası
+GLB0210,2026-11-26 00:00:00,2026-12-04 00:00:00,Tulumtaş Mh.,Villa,1016,11000000,10826.77,0.3,,Müstakil Tapulu,Emlak Ofisinden,39.765833,32.670536,İlan haritası
+GLB0211,2026-11-28 00:00:00,2026-12-04 00:00:00,Hacılar Mh.,Villa,1894,18500000,9767.69,0.15,6.5,Müstakil Tapulu,Emlak Ofisinden,39.759357,32.729081,İlan haritası
+GLB0212,2026-11-25 00:00:00,2026-12-04 00:00:00,İkizce Mh.,Konut,1348,4100000,3041.54,0.6,9.5,Müstakil Tapulu,Emlak Ofisinden,39.597388,32.659625,İlan haritası
+GLB0213,2026-11-27 00:00:00,2026-12-04 00:00:00,Bezirhane Mh.,Villa,599,1955000,3263.77,0.6,,Müstakil Tapulu,Emlak Ofisinden,39.479905,32.854389,İlan haritası
+GLB0214,2026-11-25 00:00:00,2026-12-04 00:00:00,Kızılcaşar Mh.,Villa,1150,25000000,21739.13,0.3,6.5,Müstakil Tapulu,Emlak Ofisinden,39.818485,32.741977,İlan haritası
+GLB0215,2026-11-27 00:00:00,2026-12-04 00:00:00,Topaklı Mh.,Villa,1000,2895000,2895.0,0.5,,Müstakil Tapulu,Emlak Ofisinden,39.63077,32.654057,İlan haritası
+GLB0216,2026-11-25 00:00:00,2026-12-04 00:00:00,Kızılcaşar Mh.,Villa,1150,25000000,21739.13,,6.5,Müstakil Tapulu,Emlak Ofisinden,39.81853,32.742142,İlan haritası
+GLB0217,2026-11-27 00:00:00,2026-12-04 00:00:00,Bahçelievler Mh.,Villa,6270,44800000,7145.14,0.15,6.5,Müstakil Tapulu,Emlak Ofisinden,39.744192,32.820469,İlan haritası
+GLB0218,2026-11-25 00:00:00,2026-12-04 00:00:00,Bahçelievler Mh.,Villa,1500,15000000,10000.0,0.15,,Müstakil Tapulu,Emlak Ofisinden,39.763827,32.829443,İlan haritası
+GLB0219,2026-11-27 00:00:00,2026-12-04 00:00:00,Karaoğlan Mh.,Villa,2780,25500000,9172.66,,,Müstakil Tapulu,Sahibinden,39.743753,32.830897,İlan haritası
+GLB0220,2026-11-25 00:00:00,2026-12-04 00:00:00,Bahçelievler Mh.,Villa,3805,35500000,9329.83,,,Müstakil Tapulu,Emlak Ofisinden,39.750377,32.827979,İlan haritası
+GLB0221,2026-11-27 00:00:00,2026-12-04 00:00:00,Tulumtaş Mh.,Villa,500,5500000,11000.0,0.3,,Müstakil Tapulu,Emlak Ofisinden,39.764311,32.676143,İlan haritası
+GLB0222,2026-11-27 00:00:00,2026-12-04 00:00:00,Ballıkpınar Mh.,Villa,1428,10000000,7002.8,0.2,6.5,Müstakil Tapulu,Emlak Ofisinden,39.73127,32.737514,İlan haritası
+GLB0223,2026-11-25 00:00:00,2026-12-04 00:00:00,Hacılar Mh.,Villa,1051,21000000,19980.97,0.3,6.5,Müstakil Tapulu,Emlak Ofisinden,39.785293,32.699787,İlan haritası
+GLB0224,2026-11-25 00:00:00,2026-12-04 00:00:00,Hacılar Mh.,Villa,1500,11350000,7566.67,,,Müstakil Tapulu,Emlak Ofisinden,39.745396,32.736173,İlan haritası
+GLB0225,2026-11-25 00:00:00,2026-12-04 00:00:00,Bezirhane Mh.,Villa,600,2090000,3483.33,0.6,,Müstakil Tapulu,Emlak Ofisinden,39.480885,32.855858,İlan haritası
+GLB0226,2026-11-27 00:00:00,2026-12-04 00:00:00,Taşpınar Mh.,Villa,1535,30000000,19543.97,0.15,6.5,Müstakil Tapulu,Emlak Ofisinden,39.801463,32.755026,İlan haritası
+GLB0227,2026-11-25 00:00:00,2026-12-04 00:00:00,Yağlıpınar Mh.,Konut,750,4950000,6600.0,0.2,6.5,Müstakil Tapulu,Emlak Ofisinden,39.652775,32.815257,İlan haritası
+GLB0228,2026-11-27 00:00:00,2026-12-04 00:00:00,Karaali Yazlık Mh.,Villa,2300,1900000,826.09,0.05,,Müstakil Tapulu,Emlak Ofisinden,39.605691,32.958777,İlan haritası
+GLB0229,2026-11-24 00:00:00,2026-12-04 00:00:00,Kızılcaşar Mh.,Villa,1000,28500000,28500.0,0.3,,Müstakil Tapulu,Emlak Ofisinden,39.817254,32.728371,İlan haritası
+GLB0230,2026-11-27 00:00:00,2026-12-04 00:00:00,Bezirhane Mh.,Konut,1763,3600000,2041.97,0.6,6.5,Müstakil Tapulu,Emlak Ofisinden,39.487753,32.868677,İlan haritası
+GLB0231,2026-11-27 00:00:00,2026-12-04 00:00:00,Karşıyaka Mh.,Villa,750,10500000,14000.0,0.2,,Müstakil Tapulu,Emlak Ofisinden,39.773195,32.755947,İlan haritası
+GLB0232,2026-11-24 00:00:00,2026-12-04 00:00:00,Tulumtaş Mh.,Villa,678,11000000,16224.19,0.3,,Müstakil Tapulu,Emlak Ofisinden,39.764909,32.669284,İlan haritası
+GLB0233,2026-11-24 00:00:00,2026-12-04 00:00:00,İncek Mh.,Villa,1035,22750000,21980.68,0.3,6.5,Müstakil Tapulu,Emlak Ofisinden,39.802654,32.695579,İlan haritası
+GLB0234,2026-11-27 00:00:00,2026-12-04 00:00:00,Koparan Mh.,Konut,500,6000000,12000.0,0.9,,Müstakil Tapulu,Emlak Ofisinden,39.725604,32.6688,İlan haritası
+GLB0235,2026-11-24 00:00:00,2026-12-04 00:00:00,Karaoğlan Mh.,Villa,800,7100000,8875.0,0.2,6.5,Müstakil Tapulu,Emlak Ofisinden,39.731716,32.837739,İlan haritası
+GLB0236,2026-11-27 00:00:00,2026-12-04 00:00:00,Oyaca Akarsu Mh.,Villa,402,1350000,3358.21,0.5,6.5,Müstakil Tapulu,Emlak Ofisinden,39.531544,32.596118,İlan haritası
+GLB0237,2026-11-24 00:00:00,2026-12-04 00:00:00,Ahiboz Mh.,Ticari,9260,150000000,16198.7,0.4,6.5,Müstakil Tapulu,Emlak Ofisinden,39.628397,32.835396,İlan haritası
+GLB0238,2026-11-27 00:00:00,2026-12-04 00:00:00,Hacılar Mh.,Villa,1500,14400000,9600.0,0.15,7.5,Müstakil Tapulu,Emlak Ofisinden,39.781215,32.726204,İlan haritası
+GLB0239,2026-11-27 00:00:00,2026-12-04 00:00:00,Yağlıpınar Mh.,Sanayi,5000,33250000,6650.0,0.5,9.5,Müstakil Tapulu,Emlak Ofisinden,39.655047,32.821706,İlan haritası
+GLB0240,2026-11-24 00:00:00,2026-12-04 00:00:00,Karaoğlan Mh.,Villa,1500,9900000,6600.0,,,Müstakil Tapulu,Emlak Ofisinden,39.72714,32.833708,İlan haritası
+GLB0241,2026-11-27 00:00:00,2026-12-04 00:00:00,Yağlıpınar Mh.,Sanayi,5000,33250000,6650.0,0.5,9.5,Müstakil Tapulu,Emlak Ofisinden,39.655636,32.82286,İlan haritası
+GLB0242,2026-11-24 00:00:00,2026-12-04 00:00:00,Kızılcaşar Mh.,Villa,405,15750000,38888.89,0.5,7.5,Müstakil Tapulu,Emlak Ofisinden,39.830397,32.721929,İlan haritası
+GLB0243,2026-11-24 00:00:00,2026-12-04 00:00:00,Bahçelievler Mh.,Villa,1500,18000000,12000.0,0.15,,Müstakil Tapulu,Emlak Ofisinden,39.753241,32.818617,İlan haritası
+GLB0244,2026-11-24 00:00:00,2026-12-04 00:00:00,Hacılar Mh.,Konut,1000,21900000,21900.0,0.3,6.5,Müstakil Tapulu,Emlak Ofisinden,39.786257,32.70361,İlan haritası
+GLB0245,2026-11-26 00:00:00,2026-12-04 00:00:00,Karşıyaka Mh.,Villa,1500,17500000,11666.67,0.2,,Müstakil Tapulu,Emlak Ofisinden,39.77435488112004,32.77215942531794,İlan haritası
+GLB0246,2026-11-24 00:00:00,2026-12-04 00:00:00,Hacılar Mh.,Villa,1000,12900000,12900.0,0.3,,Müstakil Tapulu,Emlak Ofisinden,39.77103460773724,32.69445245561781,İlan haritası
+GLB0247,2026-11-26 00:00:00,2026-12-04 00:00:00,Karaali Merkez Mh.,Konut,1000,950000,950.0,0.3,,Müstakil Tapulu,Emlak Ofisinden,39.66246817549666,32.95143529900972,İlan haritası
+GLB0248,2026-11-26 00:00:00,2026-12-04 00:00:00,Hacılar Mh.,Villa,1500,10900000,7266.67,0.15,6.5,Müstakil Tapulu,Emlak Ofisinden,39.75172655239561,32.74262312928622,İlan haritası
+GLB0249,2026-11-23 00:00:00,2026-12-04 00:00:00,Bahçelievler Mh.,Villa,1500,10500000,7000.0,,,Müstakil Tapulu,Emlak Ofisinden,39.75287100703869,32.81506387691505,İlan haritası
+GLB0250,2026-11-26 00:00:00,2026-12-04 00:00:00,Hacıhasan Mh.,Villa,750,7900000,10533.33,0.2,,Müstakil Tapulu,Emlak Ofisinden,39.74861801396325,32.7445452180979,İlan haritası
+GLB0251,2026-11-23 00:00:00,2026-12-04 00:00:00,Bahçelievler Mh.,Villa,750,7750000,10333.33,0.2,,Müstakil Tapulu,Emlak Ofisinden,39.7717241400515,32.82620498191859,İlan haritası
+GLB0252,2026-11-26 00:00:00,2026-12-04 00:00:00,Karşıyaka Mh.,Villa,3093,36000000,11639.19,,,Müstakil Tapulu,Emlak Ofisinden,39.77250895321533,32.74088532499795,İlan haritası
+GLB0253,2026-11-23 00:00:00,2026-12-04 00:00:00,Gökçehüyük Mh.,Villa,507,3500000,6903.35,,,Müstakil Tapulu,Emlak Ofisinden,39.66340957579003,32.72684614402301,İlan haritası
+GLB0254,2026-11-26 00:00:00,2026-12-04 00:00:00,Tulumtaş Mh.,Villa,1077,16500000,15320.33,0.6,7.5,Müstakil Tapulu,Emlak Ofisinden,39.75287253399045,32.65289592183912,İlan haritası
+GLB0255,2026-11-23 00:00:00,2026-12-04 00:00:00,İncek Mh.,Villa,1208,34500000,28559.6,0.3,6.5,Müstakil Tapulu,Emlak Ofisinden,39.81457532205467,32.70011023810986,İlan haritası
+GLB0256,2026-11-26 00:00:00,2026-12-04 00:00:00,Hacılar Mh.,Villa,750,7150000,9533.33,0.2,6.5,Müstakil Tapulu,Emlak Ofisinden,39.76922486901881,32.71512559178812,İlan haritası
+GLB0257,2026-11-23 00:00:00,2026-12-04 00:00:00,Bahçelievler Mh.,Villa,1500,12750000,8500.0,0.15,6.5,Müstakil Tapulu,Emlak Ofisinden,39.75619235760294,32.82024865783615,İlan haritası
+GLB0258,2026-11-26 00:00:00,2026-12-04 00:00:00,Hacılar Mh.,Villa,1500,15500000,10333.33,0.15,6.5,Müstakil Tapulu,Emlak Ofisinden,39.75210600915819,32.73958930337801,İlan haritası
+GLB0259,2026-11-25 00:00:00,2026-12-04 00:00:00,Bahçelievler Mh.,Villa,3000,17000000,5666.67,0.15,7.5,Müstakil Tapulu,Emlak Ofisinden,39.75058641134808,32.81178558524522,İlan haritası
+GLB0260,2026-11-23 00:00:00,2026-12-04 00:00:00,İncek Mh.,Villa,900,24000000,26666.67,0.4,6.5,Müstakil Tapulu,Emlak Ofisinden,39.78868776187512,32.69905142325115,İlan haritası
+GLB0261,2026-11-25 00:00:00,2026-12-04 00:00:00,Karşıyaka Mh.,Konut,750,8590000,11453.33,0.2,6.5,Müstakil Tapulu,Emlak Ofisinden,39.7620441256681,32.74985714696317,İlan haritası
+GLB0262,2026-11-23 00:00:00,2026-12-04 00:00:00,Hacılar Mh.,Villa,2194,12950000,5902.46,0.15,6.5,Müstakil Tapulu,Emlak Ofisinden,39.75613720167814,32.71699560535406,İlan haritası
+GLB0263,2026-11-25 00:00:00,2026-12-04 00:00:00,Kızılcaşar Mh.,Villa,372,18900000,50806.45,0.5,,Müstakil Tapulu,Emlak Ofisinden,39.82789687556062,32.72800811103422,İlan haritası
+GLB0264,2026-11-23 00:00:00,2026-12-04 00:00:00,Bahçelievler Mh.,Villa,1500,8290000,5526.67,0.15,6.5,Müstakil Tapulu,Emlak Ofisinden,39.74605127401003,32.81987832519804,İlan haritası
+GLB0265,2026-11-25 00:00:00,2026-12-04 00:00:00,Tulumtaş Mh.,Konut,752,6000000,7978.72,0.3,6.5,Müstakil Tapulu,Emlak Ofisinden,39.77638323145381,32.65695305639178,İlan haritası
+GLB0266,2026-11-25 00:00:00,2026-12-04 00:00:00,Bezirhane Mh.,Konut,500,1650000,3300.0,0.6,6.5,Müstakil Tapulu,Emlak Ofisinden,39.48268333556337,32.85829503723473,İlan haritası
+GLB0267,2026-11-25 00:00:00,2026-12-04 00:00:00,Kızılcaşar Mh.,Villa,603,17950000,29767.83,0.5,,Müstakil Tapulu,Emlak Ofisinden,39.83034504414107,32.72578811503551,İlan haritası
+GLB0268,2026-11-22 00:00:00,2026-12-04 00:00:00,İncek Mh.,Villa,1035,44000000,42512.08,,,Müstakil Tapulu,Emlak Ofisinden,39.81189909808344,32.7005977199252,İlan haritası
+GLB0269,2026-11-22 00:00:00,2026-12-04 00:00:00,İncek Mh.,Villa,1092,30000000,27472.53,0.4,6.5,Müstakil Tapulu,Emlak Ofisinden,39.80280101692571,32.70391214052054,İlan haritası
+GLB0270,2026-11-25 00:00:00,2026-12-04 00:00:00,İncek Mh.,Villa,804,27500000,34203.98,0.4,6.5,Müstakil Tapulu,Emlak Ofisinden,39.81408001884727,32.70590796926044,İlan haritası
+GLB0271,2026-11-22 00:00:00,2026-12-04 00:00:00,Oyaca Yeşilçam Mh.,Konut,3576,4590000,1283.56,0.1,6.5,Müstakil Tapulu,Emlak Ofisinden,39.53367150228411,32.61351271026292,İlan haritası
+GLB0272,2026-11-25 00:00:00,2026-12-04 00:00:00,Bahçelievler Mh.,Villa,1500,7850000,5233.33,0.15,6.5,Müstakil Tapulu,Emlak Ofisinden,39.75694679448117,32.83260314243383,İlan haritası
+GLB0273,2026-11-22 00:00:00,2026-12-04 00:00:00,Oyaca Yeşilçam Mh.,Konut,590,2499000,4235.59,,,Müstakil Tapulu,Emlak Ofisinden,39.5198138116193,32.63452356127926,İlan haritası
+GLB0274,2026-11-25 00:00:00,2026-12-04 00:00:00,Kızılcaşar Mh.,Villa,1040,24000000,23076.92,0.3,,Müstakil Tapulu,Emlak Ofisinden,39.81757417664846,32.7451967486784,İlan haritası
+GLB0275,2026-11-22 00:00:00,2026-12-04 00:00:00,Kızılcaşar Mh.,Konut,4500,225000000,50000.0,,,Müstakil Tapulu,Emlak Ofisinden,39.79939514716823,32.71811859897733,İlan haritası
+GLB0276,2026-11-22 00:00:00,2026-12-04 00:00:00,Kızılcaşar Mh.,Villa,439,25000000,56947.61,0.5,,Müstakil Tapulu,Emlak Ofisinden,39.82085773630456,32.71143895455468,İlan haritası
+GLB0277,2026-11-25 00:00:00,2026-12-04 00:00:00,Bahçelievler Mh.,Villa,750,10500000,14000.0,0.2,,Müstakil Tapulu,Emlak Ofisinden,39.77389609191849,32.81724413783881,İlan haritası
+GLB0278,2026-11-25 00:00:00,2026-12-04 00:00:00,Ballıkpınar Mh.,Konut,1500,22000000,14666.67,0.15,6.5,Müstakil Tapulu,Emlak Ofisinden,39.7451032457326,32.7116812575776,İlan haritası
+GLB0279,2026-11-22 00:00:00,2026-12-04 00:00:00,Oğulbey Mh.,Villa,750,4890000,6520.0,0.2,6.5,Müstakil Tapulu,Emlak Ofisinden,39.69029132445849,32.82848687354031,İlan haritası
+GLB0280,2026-11-25 00:00:00,2026-12-04 00:00:00,Hacılar Mh.,Villa,1753,8450000,4820.31,0.15,6.5,Müstakil Tapulu,Emlak Ofisinden,39.75149467214443,32.70408142807417,İlan haritası
+GLB0281,2026-11-22 00:00:00,2026-12-04 00:00:00,Oyaca Akarsu Mh.,Villa,736,2680000,3641.3,,,Müstakil Tapulu,Emlak Ofisinden,39.54898508693119,32.60154882448468,İlan haritası
+GLB0282,2026-11-12 00:00:00,2026-12-04 00:00:00,Ballıkpınar Mh.,Villa,11161,95000000,8511.78,0.15,6.5,Müstakil Tapulu,Emlak Ofisinden,39.7373604459949,32.70139038747279,İlan haritası
+GLB0283,2026-11-12 00:00:00,2026-12-04 00:00:00,Karşıyaka Mh.,Villa,1649,52000000,31534.26,0.2,6.5,Müstakil Tapulu,Emlak Ofisinden,39.77996059655118,32.76101106990018,İlan haritası
+GLB0284,2026-11-25 00:00:00,2026-12-04 00:00:00,Hacılar Mh.,Villa,1500,9800000,6533.33,0.15,6.5,Müstakil Tapulu,Emlak Ofisinden,39.78045231405721,32.72893792085516,İlan haritası
+GLB0285,2026-11-21 00:00:00,2026-12-04 00:00:00,Kızılcaşar Mh.,Konut,1500,24000000,16000.0,0.15,,Müstakil Tapulu,Emlak Ofisinden,39.79952704231533,32.73135244077483,İlan haritası
+GLB0286,2026-11-25 00:00:00,2026-12-04 00:00:00,Karşıyaka Mh.,Villa,3000,29000000,9666.67,0.15,6.5,Müstakil Tapulu,Emlak Ofisinden,39.77066210504611,32.74079028291349,İlan haritası
+GLB0287,2026-11-21 00:00:00,2026-12-04 00:00:00,İncek Mh.,Konut,2000,42000000,21000.0,0.4,6.5,Müstakil Tapulu,Emlak Ofisinden,39.78838315830797,32.68136970212242,İlan haritası
+GLB0288,2026-11-25 00:00:00,2026-12-04 00:00:00,Hacılar Mh.,Villa,1500,8850000,5900.0,0.15,,Müstakil Tapulu,Emlak Ofisinden,39.77946080193347,32.719136525126,İlan haritası
+GLB0289,2026-11-21 00:00:00,2026-12-04 00:00:00,Velihimmetli Mh.,Toplu Konut,819,3900000,4761.9,0.5,,Müstakil Tapulu,Emlak Ofisinden,39.68695104225701,32.65539692729973,İlan haritası
+GLB0290,2026-11-25 00:00:00,2026-12-04 00:00:00,Hacılar Mh.,Villa,1583,25000000,15792.8,0.15,,Müstakil Tapulu,Sahibinden,39.77406735698064,32.73520630760223,İlan haritası
+GLB0291,2026-11-23 00:00:00,2026-12-04 00:00:00,Hacılar Mh.,Villa,1500,11850000,7900.0,0.15,6.5,Müstakil Tapulu,Emlak Ofisinden,39.78088415886868,32.73221538098615,İlan haritası
+GLB0292,2026-11-25 00:00:00,2026-12-04 00:00:00,İncek Mh.,Villa,1008,19000000,18849.21,0.3,6.5,Müstakil Tapulu,Emlak Ofisinden,39.813832,32.693144,İlan haritası
+GLB0293,2026-11-25 00:00:00,2026-12-04 00:00:00,Taşpınar Mh.,Konut,1301,130000000,99923.14,0.9,10.5,Müstakil Tapulu,Emlak Ofisinden,39.835246,32.764398,İlan haritası
+GLB0294,2026-11-27 00:00:00,2026-12-04 00:00:00,Oğulbey Mh.,Sanayi,3000,18000000,6000.0,0.6,12.5,Müstakil Tapulu,Emlak Ofisinden,39.641288,32.829324,İlan haritası
+GLB0295,2026-11-28 00:00:00,2026-12-04 00:00:00,Oyaca Akarsu Mh.,Konut,479,1350000,2818.37,0.5,,Müstakil Tapulu,Emlak Ofisinden,39.532285,32.6,İlan haritası
+GLB0296,2026-11-25 00:00:00,2026-12-04 00:00:00,Hacılar Mh.,Konut,1513,13490000,8916.06,0.15,6.5,Müstakil Tapulu,Emlak Ofisinden,39.757122,32.745599,İlan haritası
+GLB0297,2026-11-27 00:00:00,2026-12-04 00:00:00,İncek Mh.,Konut,1000,63000000,63000.0,0.3,6.5,Müstakil Tapulu,Sahibinden,39.814782,32.693218,İlan haritası
+GLB0298,2026-11-08 00:00:00,2026-12-04 00:00:00,Karaoğlan Mh.,Villa,1000,7400000,7400.0,,,Müstakil Tapulu,Emlak Ofisinden,39.73321059008522,32.83862880745524,İlan haritası
+GLB0299,2026-11-21 00:00:00,2026-12-04 00:00:00,Tulumtaş Mh.,Villa,511,7250000,14187.87,0.3,6.5,Müstakil Tapulu,Emlak Ofisinden,39.766199792511,32.64876048229664,İlan haritası
+GLB0300,2026-11-21 00:00:00,2026-12-04 00:00:00,Kızılcaşar Mh.,Villa,15021,240000000,15977.63,,,Müstakil Tapulu,Emlak Ofisinden,39.80119250577636,32.74792685423985,İlan haritası
+GLB0301,2026-11-21 00:00:00,2026-12-04 00:00:00,Hacılar Mh.,Villa,1500,12000000,8000.0,0.12,6.5,Müstakil Tapulu,Emlak Ofisinden,39.74785190683888,32.72922844507241,İlan haritası
+GLB0302,2026-11-21 00:00:00,2026-12-04 00:00:00,Kızılcaşar Mh.,Villa,1050,44000000,41904.76,0.3,6.5,Müstakil Tapulu,Emlak Ofisinden,39.82144375267534,32.72352137764787,İlan haritası
+GLB0303,2026-11-21 00:00:00,2026-12-04 00:00:00,Kızılcaşar Mh.,Villa,345,12250000,35507.25,0.5,6.5,Müstakil Tapulu,Emlak Ofisinden,39.82901399858413,32.72306068965564,İlan haritası
+GLB0304,2026-11-24 00:00:00,2026-12-04 00:00:00,Hacılar Mh.,Villa,1568,8600000,5484.69,0.15,6.5,Müstakil Tapulu,Emlak Ofisinden,39.746648714062,32.74121391864558,İlan haritası
+GLB0305,2026-11-21 00:00:00,2026-12-04 00:00:00,Bahçelievler Mh.,Villa,1900,22000000,11578.95,0.2,6.5,Müstakil Tapulu,Emlak Ofisinden,39.77478374891124,32.82935340818965,İlan haritası
+GLB0306,2026-11-21 00:00:00,2026-12-04 00:00:00,İncek Mh.,Villa,4000,155000000,38750.0,0.4,6.5,Müstakil Tapulu,Emlak Ofisinden,39.80572505795921,32.69956786957984,İlan haritası
+GLB0307,2026-11-21 00:00:00,2026-12-04 00:00:00,Karşıyaka Mh.,Villa,1029,21000000,20408.16,0.2,6.5,Müstakil Tapulu,Emlak Ofisinden,39.77979481284242,32.75358508630008,İlan haritası
+GLB0308,2026-11-24 00:00:00,2026-12-04 00:00:00,Kızılcaşar Mh.,Konut,1500,17500000,11666.67,,,Müstakil Tapulu,Emlak Ofisinden,39.81903404341176,32.73200042275225,İlan haritası
+GLB0309,2026-11-21 00:00:00,2026-12-04 00:00:00,Hacılar Mh.,Villa,1500,12250000,8166.67,0.15,8.5,Müstakil Tapulu,Emlak Ofisinden,39.7575454013555,32.7302437832417,İlan haritası
+GLB0310,2026-11-24 00:00:00,2026-12-04 00:00:00,Hacılar Mh.,Villa,1500,15990000,10660.0,0.2,6.5,Müstakil Tapulu,Emlak Ofisinden,39.76646759020723,32.71340770851193,İlan haritası
+GLB0311,2026-11-20 00:00:00,2026-12-04 00:00:00,Karaali Merkez Mh.,Konut,164,1600000,9756.1,,,Müstakil Tapulu,Emlak Ofisinden,39.66096245583327,32.96080057079807,İlan haritası
+GLB0312,2026-11-24 00:00:00,2026-12-04 00:00:00,Karaoğlan Mh.,Villa,750,7000000,9333.33,0.2,,Müstakil Tapulu,Emlak Ofisinden,39.74039861560335,32.82442389973953,İlan haritası
+GLB0313,2026-11-24 00:00:00,2026-12-04 00:00:00,Oğulbey Mh.,Ticari,5012,42000000,8379.89,0.5,9.5,Müstakil Tapulu,Emlak Ofisinden,39.66656100668241,32.83532052724885,İlan haritası
