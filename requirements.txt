@@ -1,0 +1,14 @@
+numpy
+pandas
+geopandas
+shapely
+rasterio
+pyogrio
+scikit-learn
+xgboost
+lightgbm
+shap
+esda
+libpysal
+matplotlib
+joblib
