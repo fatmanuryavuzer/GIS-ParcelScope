@@ -12,3 +12,5 @@ esda
 libpysal
 matplotlib
 joblib
+scipy
+pyarrow
