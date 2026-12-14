@@ -1,0 +1,8 @@
+weights,variable,morans_i,expected_i,z_score,p_value_perm,p_value_normal
+KNN k=4,log_unit_tl_m2,0.6303,-0.0033,16.901,0.001,7.35e-65
+KNN k=6,log_unit_tl_m2,0.6187,-0.0033,20.039,0.001,5.19e-93
+KNN k=8,log_unit_tl_m2,0.6294,-0.0033,23.827,0.001,7.68e-128
+KNN k=12,log_unit_tl_m2,0.6067,-0.0033,28.133,0.001,6.53e-180
+distance band 1000 m (57 isolated),log_unit_tl_m2,0.6164,-0.0033,11.512,0.001,1.45e-34
+distance band 2000 m (19 isolated),log_unit_tl_m2,0.618,-0.0033,18.106,0.001,4.32e-72
+distance band 3000 m (6 isolated),log_unit_tl_m2,0.6059,-0.0033,20.584,0.001,6.16e-96
