@@ -1,0 +1,5 @@
+{"type": "FeatureCollection", "features": [
+ {"type": "Feature", "geometry": {"type": "Point", "coordinates": [32.8060, 39.7880]},
+  "properties": {"listing_id": "NEW0001", "ilan_tarihi": "2026-12-15", "mahalle": "Örnek Mh.", "imar_durumu": "Villa",
+                 "m2": 1000, "fiyat_tl": 12500000, "emsal": 0.20, "gabari": "6.5",
+                 "tapu_durumu": "Müstakil Tapulu", "kimden": "Emlak Ofisinden"}}]}

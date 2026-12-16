@@ -1,0 +1,5 @@
+{"type": "FeatureCollection", "features": [
+ {"type": "Feature", "geometry": {"type": "Point", "coordinates": [32.8150, 39.7950]},
+  "properties": {"layer": "public_transport", "name": "Example new metro station"}},
+ {"type": "Feature", "geometry": {"type": "Polygon", "coordinates": [[[32.788, 39.779], [32.792, 39.779], [32.792, 39.782], [32.788, 39.782], [32.788, 39.779]]]},
+  "properties": {"layer": "parks", "name": "Example new park"}}]}

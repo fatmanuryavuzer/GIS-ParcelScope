@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="48" viewBox="0 0 300 48">
+  <g fill="none" stroke="#2f5d3a" stroke-width="2.6" stroke-linejoin="round">
+    <path d="M6 18 L24 9 L42 18 L24 27 Z"/>
+    <path d="M6 25 L24 34 L42 25"/>
+    <path d="M6 32 L24 41 L42 32"/>
+  </g>
+  <text x="54" y="33" font-family="Georgia, 'Times New Roman', serif" font-size="25" font-weight="700" fill="#1f3d28">GIS-ParcelScope</text>
+</svg>
