@@ -29,9 +29,11 @@ with left:
         with st.form("filters", border=False):
             mh = st.selectbox(":material/location_on: Mahalle", ["All"] + sorted(df.mahalle.dropna().unique()))
             bmax = float(np.ceil(df.fiyat_tl.quantile(0.98) / 1e6))
-            budget = st.slider(":material/payments: Budget (million TL)", 0.0, bmax, (0.0, min(30.0, bmax)), 0.5)
+            budget = st.slider(":material/payments: Budget (million TL)", 0.0, bmax, (0.0, bmax), 0.5,
+                               help="The top of the slider means \"and above\", so all listings are included.")
             amax = int(np.ceil(df.m2.quantile(0.98) / 100) * 100)
-            area = st.slider(":material/crop_free: Area (m²)", 0, amax, (0, min(5000, amax)), 50)
+            area = st.slider(":material/crop_free: Area (m²)", 0, amax, (0, amax), 50,
+                             help="The top of the slider means \"and above\", so all listings are included.")
             st.markdown("**:material/layers: İmar durumu**")
             imar = [o for o in C.IMAR_OPTIONS if st.checkbox(f"{o} ({(df.imar_durumu == o).sum()})", value=True,
                                                               key=f"f_{o}")]

@@ -197,7 +197,9 @@ def tl(v: float, digits: int = 0) -> str:
 # ---------------------------------------------------------------------------
 # The map libraries (Leaflet, jQuery, Bootstrap, Font Awesome, Awesome Markers)
 # are served from app/static, so the maps work without internet access.
-_S = "/app/static"
+# The path is relative to the map component's frame (<app>/component/streamlit_folium.st_folium/index.html),
+# so it also works when the app runs under a URL prefix (e.g. Streamlit Community Cloud).
+_S = "../../app/static"
 folium.Map.default_js = [
     ("leaflet", f"{_S}/leaflet/leaflet.js"),
     ("jquery", f"{_S}/jquery.min.js"),

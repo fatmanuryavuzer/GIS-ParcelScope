@@ -15,7 +15,7 @@ CME434 Geographic Information Systems, Department of Computer Engineering, Karab
 
 **Supervisor: Dr. Öğr. Üyesi Sohaib K. M. Abujayyab**
 
-Hosted system: _link will be added_
+Hosted system: https://gis-parcelscope-golbasi.streamlit.app
 Zenodo DOI: _badge will be added_
 
 ## About
