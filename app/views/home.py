@@ -82,7 +82,7 @@ with mid:
             n_pages = max(1, int(np.ceil(len(sel) / PAGE)))
             page = min(st.session_state.get("page", 1), n_pages)
             shown = sel.iloc[(page - 1) * PAGE: page * PAGE]
-            for r in shown.itertuples():
+            for num, r in enumerate(shown.itertuples(), 1):
                 with st.container(border=True):
                     cc = st.columns([0.12, 0.85, 1.3, 1.5], vertical_alignment="center")
                     cc[0].checkbox("compare", value=r.listing_id in basket, key=f"cmp_{r.listing_id}",
@@ -95,7 +95,7 @@ with mid:
                     loc = str(r.mahalle).replace(" Mh.", "") if pd.notna(r.mahalle) else "Gölbaşı"
                     cc[2].markdown(f"""<div class="ps-lc">
                         <div class="row">{ui.icon('pin', 18, '#b4472b')}<span class="loc">{loc}</span></div>
-                        <div class="sub">Gölbaşı · {r.listing_id}</div>
+                        <div class="sub">{ui.pin_badge(num)}Gölbaşı · {r.listing_id}</div>
                         <div class="row">{ui.icon('area', 18, '#1f2a1f')}{ui.tl(r.m2)} m²</div>
                         <div class="row">{ui.icon('layers', 18, '#1f2a1f')}{r.imar_durumu}</div></div>""",
                                    unsafe_allow_html=True)
@@ -169,12 +169,16 @@ with right:
     ui.add_listings(m, sel, color_by="fair", radius=4, name="Listings")
     if tab.startswith("Listings") and len(sel):
         ui.add_price_labels(m, shown)
+    ui.add_basket_marks(m, df[df.listing_id.isin(basket)])
     if len(sel):
         m.fit_bounds([[sel.latitude.min(), sel.longitude.min()], [sel.latitude.max(), sel.longitude.max()]],
                      padding=(20, 20))
     ui.finish_map(m)
     st_folium(m, height=720, width="stretch", returned_objects=[], key="home_map")
     ui.fair_legend()
+    st.markdown('<div style="font-size:.85rem;color:var(--ps-muted)">Numbered pins = the cards on this page. '
+                '<span style="display:inline-block;width:12px;height:12px;border:3px solid #e0a100;border-radius:50%;'
+                'vertical-align:-2px"></span> Gold ring = listing in the compare basket.</div>', unsafe_allow_html=True)
 
 # ---------------------------------------------------------------------------
 # Compare basket (bottom)

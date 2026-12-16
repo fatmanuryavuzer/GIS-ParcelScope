@@ -342,17 +342,42 @@ def add_index_legend(m: folium.Map, grid: np.ndarray | None = None, as_tl: bool 
     MapLegend(title, items).add_to(m)
 
 
+def pin_badge(n: int) -> str:
+    """Small numbered badge, the same as the numbered pin on the map."""
+    return (f'<span style="display:inline-flex;align-items:center;justify-content:center;width:22px;height:22px;'
+            f'border-radius:50%;background:#1f3d28;color:#fff;font:700 12px sans-serif;margin-right:6px">{n}</span>')
+
+
 def add_price_labels(m: folium.Map, df: pd.DataFrame, col: str = "pred_tl_m2"):
-    """Dark green price pins with the predicted TL/m² (like map labels)."""
-    fg = folium.FeatureGroup(name="Price labels")
+    """Numbered pins (1, 2, ...) for the listings shown as cards; the number matches the card.
+    The TL/m² value is in the tooltip, so labels never overlap each other."""
+    fg = folium.FeatureGroup(name="Numbered listings (cards)")
+    what = "model" if col == "pred_tl_m2" else "asking"
+    for i, r in enumerate(df.itertuples(), 1):
+        html = (f'<div style="position:absolute;left:-14px;top:-34px;width:28px;height:28px;'
+                f'border-radius:50% 50% 50% 0;transform:rotate(-45deg);background:#1f3d28;border:2px solid #fff;'
+                f'box-shadow:0 2px 5px rgba(0,0,0,.35)"></div>'
+                f'<div style="position:absolute;left:-14px;top:-32px;width:28px;text-align:center;color:#fff;'
+                f'font:700 13px/24px sans-serif">{i}</div>')
+        folium.Marker([r.latitude, r.longitude],
+                      tooltip=f"{i}. {r.listing_id}: {tl(getattr(r, col))} TL/m² ({what})",
+                      icon=folium.DivIcon(icon_size=(0, 0), icon_anchor=(0, 0), class_name="ps-pin", html=html)
+                      ).add_to(fg)
+    fg.add_to(m)
+
+
+def add_basket_marks(m: folium.Map, df: pd.DataFrame):
+    """Gold rings with a "Compare" tag for the listings in the compare basket."""
+    fg = folium.FeatureGroup(name="Compare basket")
     for r in df.itertuples():
+        folium.CircleMarker([r.latitude, r.longitude], radius=14, color="#e0a100", weight=4, fill=True,
+                            fill_color="#e0a100", fill_opacity=0.18,
+                            tooltip=f"In compare basket: {r.listing_id}").add_to(fg)
         folium.Marker([r.latitude, r.longitude], icon=folium.DivIcon(
-            icon_size=(1, 1), icon_anchor=(0, 0),
-            html=(f'<div style="transform:translate(-50%,-140%);white-space:nowrap;background:#1f3d28;color:#fff;'
-                  f'border:2px solid #fff;border-radius:8px;padding:2px 8px;font:700 12px Segoe UI,sans-serif;'
-                  f'box-shadow:0 2px 6px rgba(0,0,0,.25)">{tl(getattr(r, col))} TL/m²</div>'
-                  f'<div style="transform:translate(-50%,-90%);width:12px;height:12px;border-radius:50% 50% 50% 0;'
-                  f'background:#8f2d1f;border:2px solid #fff;rotate:-45deg"></div>'))).add_to(fg)
+            icon_size=(0, 0), icon_anchor=(0, 0), class_name="ps-pin",
+            html=('<div style="position:absolute;left:16px;top:-10px;white-space:nowrap;background:#e0a100;'
+                  'color:#1f2a1f;border-radius:10px;padding:1px 7px;font:700 11px/16px sans-serif;'
+                  f'box-shadow:0 1px 4px rgba(0,0,0,.3)">Compare · {r.listing_id}</div>'))).add_to(fg)
     fg.add_to(m)
 
 

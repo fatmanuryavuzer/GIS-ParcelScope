@@ -24,13 +24,13 @@ if len(pick) < 2:
 
 sub = df.set_index("listing_id").loc[pick].reset_index()
 cols = st.columns(len(sub))
-for col, r in zip(cols, sub.itertuples()):
+for num, (col, r) in enumerate(zip(cols, sub.itertuples()), 1):
     with col, st.container(border=True):
         st_folium(ui.satellite_map(r.latitude, r.longitude), height=230, width="stretch",
                   returned_objects=[], key=f"sat_{r.listing_id}")
         css = {"Underpriced": "ps-under", "Fair": "ps-fair", "Overpriced": "ps-over"}[r.fair_label]
         st.markdown(f"""<div class="ps-lc"><div class="loc">{str(r.mahalle).replace(' Mh.', '')}</div>
-            <div class="sub">{r.listing_id} · {r.imar_durumu} · {ui.tl(r.m2)} m²</div>
+            <div class="sub">{ui.pin_badge(num)}{r.listing_id} · {r.imar_durumu} · {ui.tl(r.m2)} m²</div>
             <div class="price">{ui.tl(r.fiyat_tl)} TL</div>
             <div class="row">{ui.tl(r.unit_tl_m2)} TL/m² (listing)</div>
             <div class="row">{ui.tl(r.pred_tl_m2)} TL/m² (model)</div>
