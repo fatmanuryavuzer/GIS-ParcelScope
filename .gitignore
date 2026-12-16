@@ -1,0 +1,7 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+# Files written by the web app at run time (uploads, retrained models)
+app_runtime/
