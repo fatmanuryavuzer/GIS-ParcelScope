@@ -154,7 +154,7 @@ def sidebar():
     if "basemap" not in st.session_state:
         # ?basemap=offline opens the app with the offline Sentinel-2 background
         st.session_state.basemap = ("Sentinel-2 image 2026-10-09 (offline)"
-                                    if st.query_params.get("basemap") == "offline" else "Light (CARTO)")
+                                    if st.query_params.get("basemap") == "offline" else "Light gray (Esri)")
     with st.sidebar:
         st.markdown(
             f"""<div class="ps-team"><b>Active model</b><br>LightGBM v{v['version']} · {v['date']}<br>
@@ -217,7 +217,9 @@ folium.Map.default_css = [
 CENTER = [39.72, 32.80]
 
 BASEMAPS = {
-    "Light (CARTO)": ("CartoDB positron", None),
+    # keyless tile services only (CARTO tiles now show an "API key required" watermark)
+    "Light gray (Esri)": ("https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Light_Gray_Base/MapServer/tile/{z}/{y}/{x}",
+                          "Esri, HERE, Garmin, © OpenStreetMap contributors"),
     "OpenStreetMap": ("OpenStreetMap", None),
     "Satellite (Esri)": ("https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}",
                          "Esri World Imagery"),

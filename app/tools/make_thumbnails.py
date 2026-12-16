@@ -4,7 +4,8 @@ Make the listing thumbnails used on the "Find land" page (app/assets/listing_thu
     python app/tools/make_thumbnails.py <Golbasi_Sentinel2_RGB_2026-10-09_vis.tif> <repo root>
 
 1. Sentinel-2 RGB (2026-10-09, 10 m) crop of 600 m x 600 m around each listing, main roads on top.
-2. Listings outside or at the edge of the image get a small vector map (roads, parks, lakes, rivers).
+2. Listings outside or at the edge of the image get a land-cover picture made from the 30 m feature rasters
+   (ESA WorldCover shares and NDVI, data/rasters/) with roads, parks, lakes and rivers on top.
 The red square has the listing area (m²); it is schematic, not the real parcel boundary.
 """
 import os, zipfile
@@ -59,6 +60,28 @@ print("thumbs", len(df), "from S2", n_s2)
 
 # --- fallback vector thumbnails ---
 L = {k: gpd.read_file(f"{REPO}/data/osm/{k}.gpkg").to_crs(32636) for k in ["main_roads", "lakes", "parks", "rivers"]}
+LC = {k: rasterio.open(f"{REPO}/data/rasters/lc_{k}.tif") for k in ["tree", "grass", "crop", "built", "bare", "water"]}
+NDVI = rasterio.open(f"{REPO}/data/rasters/ndvi.tif")
+LC_RGB = {"tree": (62, 98, 52), "grass": (150, 172, 102), "crop": (196, 178, 120),
+          "built": (168, 160, 152), "bare": (214, 200, 170), "water": (88, 132, 170)}
+
+
+def landcover_image(b):
+    """Natural-looking colours from WorldCover class shares (30 m), shaded by NDVI, smooth upsampling."""
+    n = 24
+    rgb = np.zeros((n, n, 3)); tot = np.zeros((n, n))
+    for k, ras in LC.items():
+        a = ras.read(1, window=from_bounds(*b, ras.transform), out_shape=(n, n), boundless=True, fill_value=0)
+        a = np.where((a < 0) | ~np.isfinite(a), 0, a).astype(float)
+        rgb += a[..., None] * np.array(LC_RGB[k]); tot += a
+    base = np.where(tot[..., None] > 0, rgb / np.maximum(tot, 1e-9)[..., None], np.array(LC_RGB["bare"]))
+    v = NDVI.read(1, window=from_bounds(*b, NDVI.transform), out_shape=(n, n), boundless=True, fill_value=0)
+    v = np.clip(np.where(np.isfinite(v) & (v > -1), v, 0), 0, 0.8)
+    base = base * (1.05 - 0.35 * v[..., None])
+    img = Image.fromarray(np.clip(base, 0, 255).astype("uint8")).resize((SIZE, SIZE), Image.BICUBIC)
+    return img.filter(ImageFilter.GaussianBlur(2))
+
+
 fixed = 0
 for r in df.itertuples():
     p = f"{OUT}/{r.listing_id}.jpg"
@@ -71,7 +94,7 @@ for r in df.itertuples():
         continue
     b = (r.x - HALF, r.y - HALF, r.x + HALF, r.y + HALF)
     sc = SIZE / (2 * HALF)
-    img = Image.new("RGB", (SIZE, SIZE), (240, 234, 220))
+    img = landcover_image(b)
     d = ImageDraw.Draw(img, "RGBA")
     tr = lambda xy: [((x - b[0]) * sc, (b[3] - y) * sc) for x, y in xy]
     for name, fill in [("parks", (190, 214, 170, 255)), ("lakes", (170, 204, 226, 255))]:
@@ -85,6 +108,8 @@ for r in df.itertuples():
         for line in getattr(g, "geoms", [g]):
             d.line(tr(line.coords), fill=(255, 255, 255), width=5)
             d.line(tr(line.coords), fill=(232, 196, 120), width=3)
+    d.rectangle([3, 3, 96, 17], fill=(255, 255, 255, 210))
+    d.text((7, 5), "land cover 30 m", fill=(40, 40, 40))
     side = max(np.sqrt(r.m2) * sc, 8); c = SIZE / 2
     d.rectangle([c - side / 2, c - side / 2, c + side / 2, c + side / 2], outline=(200, 40, 30, 255), width=2,
                 fill=(220, 60, 40, 70))

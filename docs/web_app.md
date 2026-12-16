@@ -58,7 +58,7 @@ All processing runs on the app's own backend from files stored in the repository
 | Sentinel-2 RGB image 2026-10-09 (35 m PNG) and listing thumbnails | `app/assets/` | offline background map, listing cards |
 | Leaflet, jQuery, Bootstrap, Font Awesome | `app/static/` | maps work without a CDN |
 
-The online background maps (CARTO, OpenStreetMap, Esri satellite) are optional and can be switched
+The online background maps (Esri light gray, OpenStreetMap, Esri satellite) are optional and can be switched
 in the map's layer control. The app also works without them: choose the
 *Sentinel-2 image (offline)* layer, or open the app with `?basemap=offline`
 (e.g. <http://localhost:8501/?basemap=offline>).
